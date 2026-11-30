@@ -1,7 +1,7 @@
-import { AnimatePresence, Variants, motion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 
 export default function AnimatedLogo() {
-  const iconVariant: Variants = {
+  const iconVariant: any = {
     hidden: {
       pathLength: 0,
     },
