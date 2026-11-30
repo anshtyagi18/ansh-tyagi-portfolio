@@ -25,10 +25,7 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
   {
     name: "InsightIQ Demo - Enterprise AI Data Analytics Platform",
     favicon: "/images/projects/logos/stockpredictor.ico",
-    imageUrl: [
-      "/images/projects/insightiq-demo/dashboard-preview.png",
-      "/images/projects/insightiq-demo/image.png",
-    ],
+    imageUrl: ["/images/projects/insightiq-demo/dashboard-preview.png"],
     description:
       "An enterprise-grade, clean data analytics and natural language intelligence platform transforming raw business datasets (CSV, Excel, JSON) into high-density interactive dashboards, automated EDA profiles (0-100% health scoring, missingness distribution, outlier detection), and multilingual NLP querying powered by an AST-verified Python sandbox.",
     sourceCodeHref: "https://github.com/anshtyagi18/InsightIQ_demo",
